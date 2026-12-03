@@ -6,7 +6,7 @@
 A data mining project that answers one question: *is a high price suspicious, or is it just a big, new, high-quality house?*
 Instead of flagging expensive homes, the system predicts what each house **should** cost, groups similar houses into **market segments**, and flags sales that are unusual **compared with comparable homes**.
 
-🔗 **Live app:** https://YOUR-APP-NAME.streamlit.app
+🔗 **Live app:** https://ames-price-radar.streamlit.app/
 
 ---
 
